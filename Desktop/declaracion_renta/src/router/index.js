@@ -57,7 +57,8 @@ const router = createRouter({
         {
             path: '/ventas-ccf',
             name: 'ventas-ccf',
-            component: VentasCreditoFiscalView
+            component: VentasCreditoFiscalView,
+            meta: { requiresAuth: true }
         },
 
         // --- PÁGINAS EN CONSTRUCCIÓN ---
